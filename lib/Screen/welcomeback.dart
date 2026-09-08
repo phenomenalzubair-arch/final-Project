@@ -1,3 +1,4 @@
+import 'package:finalproject/utils/routes.dart';
 import 'package:flutter/material.dart';
 
 class SignInScreen extends StatefulWidget {
@@ -163,7 +164,9 @@ class _SignInScreenState extends State<SignInScreen> {
               Align(
                 alignment: Alignment.centerRight,
                 child: GestureDetector(
-                  onTap: () {},
+                  onTap: () {
+                    Navigator.pushNamed(context, RouteGenerator.forgotPassword);
+                  },
                   child: const Text(
                     'Forgot Password?',
                     style: TextStyle(
@@ -262,7 +265,9 @@ class _SignInScreenState extends State<SignInScreen> {
                       style: TextStyle(fontSize: 13, color: Colors.grey),
                     ),
                     GestureDetector(
-                      onTap: () {},
+                      onTap: () {
+                        Navigator.pushNamed(context, RouteGenerator.register);
+                      },
                       child: const Text(
                         'Sign Up',
                         style: TextStyle(
