@@ -184,11 +184,11 @@ class _SignInScreenState extends State<SignInScreen> {
                 width: double.infinity,
                 height: 48,
                 child: ElevatedButton(
-                  onPressed: _isButtonActive ? () {} : null,
+                  onPressed: () {
+                    Navigator.pushReplacementNamed(context, RouteGenerator.home);
+                  },
                   style: ElevatedButton.styleFrom(
                     elevation: 0,
-                    disabledBackgroundColor: Colors.grey.shade300,
-                    disabledForegroundColor: Colors.grey.shade600,
                     backgroundColor: Colors.green,
                     foregroundColor: Colors.white,
                     shape: RoundedRectangleBorder(

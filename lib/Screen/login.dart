@@ -1,3 +1,4 @@
+import 'package:finalproject/utils/routes.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 import 'package:flutter_svg/flutter_svg.dart';
@@ -159,7 +160,9 @@ class _LOGINNState extends State<LOGINN> {
                           borderRadius: BorderRadius.circular(14),
                         ),
                       ),
-                      onPressed: () {},
+                      onPressed: () {
+                        Navigator.pushNamed(context, RouteGenerator.signIn);
+                      },
                       child: const Text(
                         'Sign in with Email',
                         style: TextStyle(

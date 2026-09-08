@@ -15,7 +15,7 @@ class _Screen1State extends State<Screen1> {
 
     Future.delayed(const Duration(milliseconds: 2500), () {
       if (mounted) {
-        Navigator.pushReplacementNamed(context, RouteGenerator.login);
+        Navigator.pushReplacementNamed(context, RouteGenerator.onboarding);
       }
     });
   }

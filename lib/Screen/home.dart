@@ -1,4 +1,4 @@
-import 'package:finalproject/Screen/login.dart';
+import 'package:finalproject/utils/routes.dart';
 import 'package:flutter/material.dart';
 
 class OnboardingScreen extends StatefulWidget {
@@ -14,10 +14,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
 
   // Helper method for navigation to Login
   void _goToLogin() {
-    Navigator.pushReplacement(
-      context,
-      MaterialPageRoute(builder: (context) => const LOGINN()),
-    );
+    Navigator.pushReplacementNamed(context, RouteGenerator.login);
   }
 
   @override
