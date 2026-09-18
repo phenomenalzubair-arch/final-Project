@@ -160,9 +160,7 @@ class _LOGINNState extends State<LOGINN> {
                           borderRadius: BorderRadius.circular(14),
                         ),
                       ),
-                      onPressed: () {
-                        Navigator.pushNamed(context, RouteGenerator.signIn);
-                      },
+                      onPressed: () => RouteGenerator.goToSignIn(context),
                       child: const Text(
                         'Sign in with Email',
                         style: TextStyle(

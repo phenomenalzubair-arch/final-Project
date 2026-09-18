@@ -13,6 +13,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       theme: ThemeData(primarySwatch: Colors.green),
+      // home : SignInScreen(),
       initialRoute: RouteGenerator.splash,
       onGenerateRoute: RouteGenerator.generateRoute,
     );
